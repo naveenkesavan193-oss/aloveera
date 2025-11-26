@@ -1,0 +1,61 @@
+
+
+/* File: styles.css */
+
+:root{
+  --bg:#e9f7ec;
+  --card:#ffffff;
+  --muted:#2d6a4f;
+  --accent:#1b873a;
+  --radius:16px;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:var(--bg);
+  color:#1b4332;
+}
+.container{max-width:1100px;margin:0 auto;padding:1rem}
+.shop h2{text-align:center;color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1.2rem}
+
+/* Icon-style plant card */
+.card{
+  background:var(--card);
+  border-radius:var(--radius);
+  padding:1rem;
+  text-align:center;
+  box-shadow:0 4px 12px rgba(0,0,0,0.08);
+  transition:transform .2s;
+}
+.card:hover{transform:scale(1.05)}
+
+.card img{
+  width:250px;
+  height:250px;
+  object-fit:cover;
+  border-radius:50%;
+  background:#d8f3dc;
+  display:block;
+  margin:0 auto 0.8rem;
+  border:4px solid var(--accent);
+}
+
+.plant-name{margin:.3rem 0;font-size:1.1rem;font-weight:bold;color:var(--accent)}
+.price{margin:0;color:#2d6a4f;font-weight:bold}
+
+.meta{list-style:none;padding:0;margin:.5rem 0;color:var(--muted);font-size:.85rem}
+.meta li{margin:.2rem 0}
+
+.card-footer{display:flex;gap:.5rem;justify-content:center;margin-top:.5rem}
+.btn{
+  padding:.45rem .7rem;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  font-size:.85rem;
+}
+.btn.add{background:var(--accent);color:white}
+.btn.details{background:#95d5b2;color:#1b4332}
+.btn:disabled{opacity:.6}

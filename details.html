@@ -1,0 +1,48 @@
+<!-- File: details.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plant Details</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <a href="index.html" class="btn details" style="margin-bottom:1rem; display:inline-block;">← Back to Shop</a>
+
+    <section class="card" style="max-width:450px; margin:auto;">
+      <img src="aloevera.jpg" alt="Aloe Vera">
+      <div class="card-body">
+        <h2 class="plant-name">Aloe Vera</h2>
+        <p class="price">₹349</p>
+
+        <ul class="meta">
+          <li><strong>Botanical Name:</strong> Aloe barbadensis miller</li>
+          <li><strong>Light:</strong> Bright, direct to partial sunlight</li>
+          <li><strong>Water:</strong> Every 2–3 weeks</li>
+          <li><strong>Difficulty:</strong> Easy</li>
+        </ul>
+
+        <p style="color:#2d6a4f; font-size:0.9rem; margin-top:1rem;">
+          Aloe Vera is a popular medicinal plant known for its healing properties.
+          It purifies indoor air, requires very little maintenance, and thrives
+          in warm, sunny locations.
+        </p>
+
+        <div class="card-footer" style="margin-top:1rem;">
+          <button class="btn add">Add to Cart</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    document.querySelector('.btn.add').addEventListener('click', () => {
+      const btn = document.querySelector('.btn.add');
+      btn.textContent = 'Added ✓';
+      btn.disabled = true;
+    });
+  </script>
+</body>
+</html>

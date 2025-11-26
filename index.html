@@ -1,0 +1,72 @@
+<!-- File: index.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Plants E-Kart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="container">
+
+    <section id="shop" class="shop">
+      <h2>Shop Plants</h2>
+
+      <div class="grid">
+
+        <!-- Aloe Vera Card -->
+        <article class="card">
+          <img src="aloevera.jpg" alt="Aloe Vera" class="plant-img">
+          <div class="card-body">
+            <h3 class="plant-name">Aloe Vera</h3>
+            <p class="price">₹349</p>
+
+            <ul class="meta">
+              <li><strong>Light:</strong> Bright, direct to partial</li>
+              <li><strong>Water:</strong> Low (every 2–3 weeks)</li>
+            </ul>
+
+            <div class="card-footer">
+              <button class="btn add">Add to Cart</button>
+              <a href="details.html" class="btn details">Details</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Peace Lily Card -->
+        <article class="card">
+          <img src="peacelilly.jpg" alt="Peace Lily" class="plant-img">
+          <div class="card-body">
+            <h3 class="plant-name">Peace Lily</h3>
+            <p class="price">₹799</p>
+
+            <ul class="meta">
+              <li><strong>Light:</strong> Low to bright, indirect</li>
+              <li><strong>Water:</strong> Moderate (keep soil moist)</li>
+            </ul>
+
+            <div class="card-footer">
+              <button class="btn add">Add to Cart</button>
+              <a href="details.html" class="btn details">Details</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Add to Cart Script -->
+  <script>
+    document.querySelectorAll('.btn.add').forEach(btn => {
+      btn.addEventListener('click', () => {
+        btn.textContent = 'Added ✓';
+        btn.disabled = true;
+      });
+    });
+  </script>
+
+</body>
+</html>
